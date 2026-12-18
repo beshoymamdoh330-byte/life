@@ -1,0 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap');
+:root{font-family:'Cairo',sans-serif;color-scheme:dark;--bg:#090d0b;--surface:#111916;--surface2:#17211c;--surface3:#1c2922;--text:#f1f5f2;--muted:#8b9b91;--border:#24342b;--green:#10b981;--green2:#0c8e66;--gold:#d4af72;--shadow:0 18px 55px #0003}
+:root[data-theme="light"]{color-scheme:light;--bg:#f4f7f5;--surface:#fff;--surface2:#f0f5f1;--surface3:#e7f0ea;--text:#17251d;--muted:#718078;--border:#e0e9e2;--green:#079669;--green2:#087b58;--gold:#a87a32;--shadow:0 15px 45px #203a2910}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text)}button,input,textarea,select{font:inherit}button{cursor:pointer}a{color:var(--green);text-decoration:none}::selection{background:#10b98155}
